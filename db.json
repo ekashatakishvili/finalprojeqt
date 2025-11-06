@@ -1,0 +1,90 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Product 1",
+      "rate": 4.7,
+      "totalRate": 221,
+      "price": 673,
+      "discountpercent": 14,
+      "image": "https://picsum.photos/seed/product1/300/300"
+    },
+    {
+      "id": 2,
+      "name": "Product 2",
+      "rate": 3.9,
+      "totalRate": 128,
+      "price": 412,
+      "image": "https://picsum.photos/seed/product2/300/300"
+    },
+    {
+      "id": 3,
+      "name": "Product 3",
+      "rate": 4.5,
+      "totalRate": 347,
+      "price": 832,
+      "discountpercent": 25,
+      "image": "https://picsum.photos/seed/product3/300/300"
+    },
+    {
+      "id": 4,
+      "name": "Product 4",
+      "rate": 2.8,
+      "totalRate": 92,
+      "price": 278,
+      "image": "https://picsum.photos/seed/product4/300/300"
+    },
+    {
+      "id": 5,
+      "name": "Product 5",
+      "rate": 4.1,
+      "totalRate": 401,
+      "price": 954,
+      "discountpercent": 40,
+      "image": "https://picsum.photos/seed/product5/300/300"
+    },
+    {
+      "id": 6,
+      "name": "Product 6",
+      "rate": 3.5,
+      "totalRate": 287,
+      "price": 583,
+      "image": "https://picsum.photos/seed/product6/300/300"
+    },
+    {
+      "id": 7,
+      "name": "Product 7",
+      "rate": 4.8,
+      "totalRate": 489,
+      "price": 729,
+      "discountpercent": 12,
+      "image": "https://picsum.photos/seed/product7/300/300"
+    },
+    {
+      "id": 8,
+      "name": "Product 8",
+      "rate": 2.9,
+      "totalRate": 173,
+      "price": 318,
+      "image": "https://picsum.photos/seed/product8/300/300"
+    },
+    {
+      "id": 9,
+      "name": "Product 9",
+      "rate": 4.3,
+      "totalRate": 258,
+      "price": 654,
+      "discountpercent": 33,
+      "image": "https://picsum.photos/seed/product9/300/300"
+    },
+    {
+      "id": 10,
+      "name": "Product 10",
+      "rate": 3.7,
+      "totalRate": 205,
+      "price": 471,
+      "image": "https://picsum.photos/seed/product10/300/300"
+    }
+    
+  ]
+}
